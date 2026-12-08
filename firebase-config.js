@@ -24,7 +24,7 @@ if (firebaseConfig.apiKey.startsWith("PASTE") || firebaseConfig.databaseURL.incl
   addEventListener("DOMContentLoaded", () => {
     const d = document.createElement("div");
     d.style.cssText = "position:fixed;top:0;left:0;right:0;background:#ef4444;color:#fff;padding:12px;font:700 16px system-ui;text-align:center;z-index:99";
-    d.textContent = "Firebase is not configured yet. Edit js/firebase-config.js and paste your config.";
+    d.textContent = "Firebase is not configured yet. Edit firebase-config.js and paste your config.";
     document.body.prepend(d);
   });
 }

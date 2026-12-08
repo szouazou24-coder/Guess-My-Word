@@ -17,7 +17,7 @@ export async function createSession(uid) {
   throw last;
 }
 export async function loadRoster(pin) {
-  const data = await (await fetch("data/roster-sample.json")).json();
+  const data = await (await fetch("roster-sample.json")).json();
   const roster = {};
   data.students.forEach(s => { roster[s.studentNumber] = { name: s.name }; });
   await set(sref(pin, "roster"), roster);
@@ -34,7 +34,7 @@ export const releaseSeat = (pin, n, uid) => update(sref(pin), { [`seats/${n}`]: 
 
 // ---- No-repeat word deck (remembered per teacher, across sessions) ----
 export async function drawWord(uid) {
-  const entries = (await (await fetch("data/vocabulary.json")).json()).entries;
+  const entries = (await (await fetch("vocabulary.json")).json()).entries;
   const r = ref(db, `teachers/${uid}/deck`);
   const d = (await get(r)).val() || {};
   const { entry, used, reset } = pickNext(entries, Object.keys(d.used || {}), d.lastCat, d.lastId);
