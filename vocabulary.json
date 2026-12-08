@@ -1,0 +1,1194 @@
+{
+ "version": 1,
+ "categories": [
+  "travel",
+  "emotions",
+  "professions",
+  "tech",
+  "animals",
+  "food",
+  "entertainment",
+  "sports",
+  "school",
+  "objects"
+ ],
+ "formats": [
+  "description",
+  "storytelling",
+  "personal_experience",
+  "situation",
+  "imagination"
+ ],
+ "entries": [
+  {
+   "id": "tr01",
+   "cat": "travel",
+   "fmt": "situation",
+   "lvl": "easy",
+   "word": "passport",
+   "wrong": [
+    "ticket",
+    "suitcase",
+    "map"
+   ],
+   "hook": "Imagine you are at the airport and the officer says, \"Please show me this.\"",
+   "script": "It is a small book with your photo inside. Without it, you cannot leave the country. Everyone is afraid of losing it on holiday.",
+   "help": [
+    "airport",
+    "photo",
+    "country",
+    "officer",
+    "stamp"
+   ],
+   "keys": [
+    "airport",
+    "photo",
+    "stamp"
+   ]
+  },
+  {
+   "id": "tr02",
+   "cat": "travel",
+   "fmt": "personal_experience",
+   "lvl": "medium",
+   "word": "souvenir",
+   "wrong": [
+    "postcard",
+    "luggage",
+    "guidebook"
+   ],
+   "hook": "Every time I come back from a trip, my mom asks, \"Where is mine?\"",
+   "script": "I always buy small things like keychains or magnets. They are not useful, but they remind me of the place. Friends and family love getting one.",
+   "help": [
+    "remember",
+    "gift",
+    "keychain",
+    "shop",
+    "trip"
+   ],
+   "keys": [
+    "gift",
+    "remember",
+    "shop"
+   ]
+  },
+  {
+   "id": "tr03",
+   "cat": "travel",
+   "fmt": "imagination",
+   "lvl": "hard",
+   "word": "jet lag",
+   "wrong": [
+    "homesick",
+    "sunburn",
+    "delay"
+   ],
+   "hook": "Imagine your body lives in Bangkok, but your phone says it is morning in London.",
+   "script": "You land in a new country and feel sleepy at lunch, then wide awake at 3 a.m. Your brain is still on the old clock. Coffee helps a little, but not enough.",
+   "help": [
+    "time zone",
+    "sleepy",
+    "flight",
+    "clock",
+    "tired"
+   ],
+   "keys": [
+    "time zone",
+    "sleepy",
+    "flight"
+   ]
+  },
+  {
+   "id": "em01",
+   "cat": "emotions",
+   "fmt": "personal_experience",
+   "lvl": "easy",
+   "word": "nervous",
+   "wrong": [
+    "bored",
+    "angry",
+    "lazy"
+   ],
+   "hook": "My hands were cold and my heart was going boom-boom-boom.",
+   "script": "It was the first day of my presentation. I forgot my first sentence. I wanted to run away, but I smiled and started.",
+   "help": [
+    "heart",
+    "hands",
+    "presentation",
+    "shaking",
+    "worried"
+   ],
+   "keys": [
+    "heart",
+    "presentation",
+    "worried"
+   ]
+  },
+  {
+   "id": "em02",
+   "cat": "emotions",
+   "fmt": "storytelling",
+   "lvl": "medium",
+   "word": "jealous",
+   "wrong": [
+    "proud",
+    "generous",
+    "curious"
+   ],
+   "hook": "My best friend got a brand new phone, and suddenly I stopped smiling.",
+   "script": "I said, \"Wow, nice!\" but inside I wanted it so much. She had what I wanted. I felt a little bad about feeling this way.",
+   "help": [
+    "friend",
+    "want",
+    "unfair",
+    "envy",
+    "inside"
+   ],
+   "keys": [
+    "friend",
+    "want",
+    "envy"
+   ]
+  },
+  {
+   "id": "em03",
+   "cat": "emotions",
+   "fmt": "description",
+   "lvl": "hard",
+   "word": "homesick",
+   "wrong": [
+    "lonely",
+    "exhausted",
+    "embarrassed"
+   ],
+   "hook": "It is the feeling you get at 10 p.m. when you smell food that reminds you of mom's kitchen.",
+   "script": "You are far from your family, maybe at a camp or abroad. Everything is fine, but you miss your own bed and your own people. You call them just to hear a familiar voice.",
+   "help": [
+    "miss",
+    "family",
+    "far away",
+    "camp",
+    "voice"
+   ],
+   "keys": [
+    "miss",
+    "family",
+    "far away"
+   ]
+  },
+  {
+   "id": "pr01",
+   "cat": "professions",
+   "fmt": "situation",
+   "lvl": "easy",
+   "word": "pilot",
+   "wrong": [
+    "driver",
+    "sailor",
+    "engineer"
+   ],
+   "hook": "You are on a plane and hear, \"Good morning, this is your captain speaking.\"",
+   "script": "This person sits at the front and wears a nice uniform. They fly the plane over clouds and oceans. Hundreds of people trust them.",
+   "help": [
+    "plane",
+    "uniform",
+    "captain",
+    "clouds",
+    "passengers"
+   ],
+   "keys": [
+    "plane",
+    "captain",
+    "uniform"
+   ]
+  },
+  {
+   "id": "pr02",
+   "cat": "professions",
+   "fmt": "description",
+   "lvl": "medium",
+   "word": "journalist",
+   "wrong": [
+    "lawyer",
+    "photographer",
+    "novelist"
+   ],
+   "hook": "This person asks lots of questions, and the answers end up on TV or in the news.",
+   "script": "They go to events, talk to people, and check facts. Then they write a story for everyone to read. Sometimes they work in dangerous places.",
+   "help": [
+    "news",
+    "questions",
+    "facts",
+    "report",
+    "story"
+   ],
+   "keys": [
+    "news",
+    "questions",
+    "report"
+   ]
+  },
+  {
+   "id": "pr03",
+   "cat": "professions",
+   "fmt": "imagination",
+   "lvl": "hard",
+   "word": "firefighter",
+   "wrong": [
+    "paramedic",
+    "soldier",
+    "mechanic"
+   ],
+   "hook": "Imagine your alarm rings at midnight, and you must slide down a pole.",
+   "script": "You jump into a big red truck and race through the city. Heat, smoke and fear are all around, but you go inside anyway. Many people call you a hero.",
+   "help": [
+    "truck",
+    "smoke",
+    "rescue",
+    "hero",
+    "emergency"
+   ],
+   "keys": [
+    "truck",
+    "smoke",
+    "rescue"
+   ]
+  },
+  {
+   "id": "te01",
+   "cat": "tech",
+   "fmt": "situation",
+   "lvl": "easy",
+   "word": "charger",
+   "wrong": [
+    "speaker",
+    "keyboard",
+    "camera"
+   ],
+   "hook": "It is 5% battery and you are shouting, \"Does anyone have one?\"",
+   "script": "It is a cable with a plug. You put one end in the wall and the other in your phone. Without it, your phone becomes a dead rectangle.",
+   "help": [
+    "battery",
+    "cable",
+    "plug",
+    "phone",
+    "wall"
+   ],
+   "keys": [
+    "battery",
+    "cable",
+    "plug"
+   ]
+  },
+  {
+   "id": "te02",
+   "cat": "tech",
+   "fmt": "personal_experience",
+   "lvl": "medium",
+   "word": "password",
+   "wrong": [
+    "username",
+    "website",
+    "download"
+   ],
+   "hook": "Yesterday I typed it five times and the screen said, \"Wrong.\"",
+   "script": "It is a secret code that protects your account. I always forget mine, so I use my pet's name. Experts say never share it with anyone.",
+   "help": [
+    "secret",
+    "account",
+    "forget",
+    "code",
+    "protect"
+   ],
+   "keys": [
+    "secret",
+    "account",
+    "forget"
+   ]
+  },
+  {
+   "id": "te03",
+   "cat": "tech",
+   "fmt": "imagination",
+   "lvl": "hard",
+   "word": "influencer",
+   "wrong": [
+    "programmer",
+    "engineer",
+    "reporter"
+   ],
+   "hook": "Imagine thousands of strangers watch you eat breakfast every morning.",
+   "script": "You post photos and videos online, and people follow your life. Companies send you free things and ask you to show them. It looks easy, but you must always be creative.",
+   "help": [
+    "followers",
+    "post",
+    "online",
+    "brand",
+    "famous"
+   ],
+   "keys": [
+    "followers",
+    "post",
+    "famous"
+   ]
+  },
+  {
+   "id": "an01",
+   "cat": "animals",
+   "fmt": "description",
+   "lvl": "easy",
+   "word": "elephant",
+   "wrong": [
+    "hippo",
+    "giraffe",
+    "rhino"
+   ],
+   "hook": "This animal is huge, gray and has a very long nose.",
+   "script": "Its ears are big like fans. It is the national animal of Thailand. It never forgets, and it loves water.",
+   "help": [
+    "trunk",
+    "big",
+    "gray",
+    "Thailand",
+    "ears"
+   ],
+   "keys": [
+    "trunk",
+    "gray",
+    "ears"
+   ]
+  },
+  {
+   "id": "an02",
+   "cat": "animals",
+   "fmt": "storytelling",
+   "lvl": "medium",
+   "word": "chameleon",
+   "wrong": [
+    "lizard",
+    "frog",
+    "snake"
+   ],
+   "hook": "Once upon a time, a small animal was scared of a hungry bird, so it did something magical.",
+   "script": "Its skin turned green like the leaves around it. The bird flew past and saw nothing. This animal is famous for changing colors.",
+   "help": [
+    "colors",
+    "hide",
+    "skin",
+    "leaf",
+    "lizard"
+   ],
+   "keys": [
+    "colors",
+    "hide",
+    "skin"
+   ]
+  },
+  {
+   "id": "an03",
+   "cat": "animals",
+   "fmt": "situation",
+   "lvl": "hard",
+   "word": "migration",
+   "wrong": [
+    "hibernation",
+    "extinction",
+    "adaptation"
+   ],
+   "hook": "Every winter, birds fly thousands of kilometers, and nobody gives them a map.",
+   "script": "Animals leave one place and travel to another for food or warm weather. They do this every year in big groups. Whales, birds and butterflies all do it.",
+   "help": [
+    "travel",
+    "season",
+    "warm",
+    "group",
+    "journey"
+   ],
+   "keys": [
+    "season",
+    "journey",
+    "warm"
+   ]
+  },
+  {
+   "id": "fo01",
+   "cat": "food",
+   "fmt": "personal_experience",
+   "lvl": "easy",
+   "word": "noodles",
+   "wrong": [
+    "rice",
+    "bread",
+    "pizza"
+   ],
+   "hook": "When I am hungry after school, I always want a hot bowl of this.",
+   "script": "They are long and thin. You eat them with chopsticks or a fork. Some are spicy, some are in soup, and I love them all.",
+   "help": [
+    "soup",
+    "chopsticks",
+    "long",
+    "bowl",
+    "spicy"
+   ],
+   "keys": [
+    "soup",
+    "long",
+    "bowl"
+   ]
+  },
+  {
+   "id": "fo02",
+   "cat": "food",
+   "fmt": "description",
+   "lvl": "medium",
+   "word": "street food",
+   "wrong": [
+    "fast food",
+    "buffet",
+    "leftovers"
+   ],
+   "hook": "In Thailand, you smell it before you see it.",
+   "script": "It is cooked on a cart or small stall beside the road. It is cheap, tasty and ready in two minutes. Tourists love it, and locals eat it every day.",
+   "help": [
+    "cart",
+    "cheap",
+    "stall",
+    "smell",
+    "tourists"
+   ],
+   "keys": [
+    "cart",
+    "cheap",
+    "tourists"
+   ]
+  },
+  {
+   "id": "fo03",
+   "cat": "food",
+   "fmt": "imagination",
+   "lvl": "hard",
+   "word": "leftovers",
+   "wrong": [
+    "ingredients",
+    "appetizer",
+    "dessert"
+   ],
+   "hook": "Imagine you open the fridge at midnight and find a gift from yesterday.",
+   "script": "It is the food nobody finished at dinner. You heat it up the next day, and sometimes it tastes even better. Parents always say, \"Do not throw it away!\"",
+   "help": [
+    "fridge",
+    "yesterday",
+    "heat up",
+    "dinner",
+    "waste"
+   ],
+   "keys": [
+    "fridge",
+    "yesterday",
+    "dinner"
+   ]
+  },
+  {
+   "id": "en01",
+   "cat": "entertainment",
+   "fmt": "situation",
+   "lvl": "easy",
+   "word": "popcorn",
+   "wrong": [
+    "candy",
+    "chips",
+    "cookies"
+   ],
+   "hook": "You are in a dark room, the screen is huge, and you hold a big bucket of this.",
+   "script": "It is crunchy and salty or sweet. You hear a pop when it is made. People eat it at the cinema.",
+   "help": [
+    "cinema",
+    "crunchy",
+    "salty",
+    "bucket",
+    "movie"
+   ],
+   "keys": [
+    "cinema",
+    "crunchy",
+    "bucket"
+   ]
+  },
+  {
+   "id": "en02",
+   "cat": "entertainment",
+   "fmt": "storytelling",
+   "lvl": "medium",
+   "word": "plot twist",
+   "wrong": [
+    "trailer",
+    "sequel",
+    "subtitle"
+   ],
+   "hook": "Everyone thinks they know the ending, and then, boom, the whole story changes.",
+   "script": "The friend is really the villain, or the hero was dreaming all along. You gasp and shout at the screen. It is the best moment in a good movie.",
+   "help": [
+    "surprise",
+    "ending",
+    "villain",
+    "story",
+    "shock"
+   ],
+   "keys": [
+    "surprise",
+    "ending",
+    "villain"
+   ]
+  },
+  {
+   "id": "en03",
+   "cat": "entertainment",
+   "fmt": "personal_experience",
+   "lvl": "hard",
+   "word": "binge-watch",
+   "wrong": [
+    "subscribe",
+    "stream",
+    "rewind"
+   ],
+   "hook": "Last weekend I said, \"Just one more,\" and suddenly it was 3 a.m.",
+   "script": "I started a new series on Friday night. I watched episode after episode without stopping. On Monday I was very sleepy at school.",
+   "help": [
+    "series",
+    "episode",
+    "weekend",
+    "stop",
+    "sleepy"
+   ],
+   "keys": [
+    "series",
+    "episode",
+    "sleepy"
+   ]
+  },
+  {
+   "id": "sp01",
+   "cat": "sports",
+   "fmt": "description",
+   "lvl": "easy",
+   "word": "goalkeeper",
+   "wrong": [
+    "referee",
+    "coach",
+    "striker"
+   ],
+   "hook": "On a football team, this player is the only one who can use hands.",
+   "script": "They stand in front of the net. They jump and dive to stop the ball. When they win the game, everyone cheers.",
+   "help": [
+    "net",
+    "hands",
+    "dive",
+    "football",
+    "stop"
+   ],
+   "keys": [
+    "net",
+    "hands",
+    "dive"
+   ]
+  },
+  {
+   "id": "sp02",
+   "cat": "sports",
+   "fmt": "situation",
+   "lvl": "medium",
+   "word": "warm-up",
+   "wrong": [
+    "half-time",
+    "trophy",
+    "penalty"
+   ],
+   "hook": "Before every match, the coach shouts, \"Do not skip this part!\"",
+   "script": "You run slowly and stretch your legs and arms. This helps your body get ready. If you skip it, you can get hurt.",
+   "help": [
+    "stretch",
+    "run",
+    "muscles",
+    "before",
+    "hurt"
+   ],
+   "keys": [
+    "stretch",
+    "before",
+    "muscles"
+   ]
+  },
+  {
+   "id": "sp03",
+   "cat": "sports",
+   "fmt": "imagination",
+   "lvl": "hard",
+   "word": "underdog",
+   "wrong": [
+    "champion",
+    "veteran",
+    "rookie"
+   ],
+   "hook": "Imagine a small team plays the best team in the world, and nobody believes in them.",
+   "script": "Everyone says they will lose. But they train hard and never give up. If they win, the whole stadium goes crazy.",
+   "help": [
+    "weaker",
+    "surprise",
+    "believe",
+    "win",
+    "expect"
+   ],
+   "keys": [
+    "weaker",
+    "surprise",
+    "believe"
+   ]
+  },
+  {
+   "id": "sc01",
+   "cat": "school",
+   "fmt": "situation",
+   "lvl": "easy",
+   "word": "homework",
+   "wrong": [
+    "exam",
+    "uniform",
+    "timetable"
+   ],
+   "hook": "The teacher says, \"Class dismissed,\" but then adds, \"Do not forget...\"",
+   "script": "It is work you take home after school. You do it at your desk at night. Many students finish it in the morning before class!",
+   "help": [
+    "night",
+    "desk",
+    "teacher",
+    "finish",
+    "deadline"
+   ],
+   "keys": [
+    "deadline",
+    "night",
+    "teacher"
+   ]
+  },
+  {
+   "id": "sc02",
+   "cat": "school",
+   "fmt": "personal_experience",
+   "lvl": "medium",
+   "word": "cram",
+   "wrong": [
+    "revise",
+    "memorize",
+    "skip"
+   ],
+   "hook": "The night before the test, I put on my headphones and opened every book.",
+   "script": "I had only six hours to learn one month of lessons. I drank three coffees and did not sleep. The next day I remembered nothing.",
+   "help": [
+    "last minute",
+    "exam",
+    "coffee",
+    "memorize",
+    "stress"
+   ],
+   "keys": [
+    "last minute",
+    "exam",
+    "stress"
+   ]
+  },
+  {
+   "id": "sc03",
+   "cat": "school",
+   "fmt": "description",
+   "lvl": "hard",
+   "word": "scholarship",
+   "wrong": [
+    "tuition",
+    "diploma",
+    "curriculum"
+   ],
+   "hook": "This is the dream of many students: studying without paying.",
+   "script": "A school, company or government gives you money for studying. Usually you must have great grades or a special talent. It can change your whole future.",
+   "help": [
+    "money",
+    "grades",
+    "apply",
+    "university",
+    "free"
+   ],
+   "keys": [
+    "money",
+    "grades",
+    "apply"
+   ]
+  },
+  {
+   "id": "ob01",
+   "cat": "objects",
+   "fmt": "description",
+   "lvl": "easy",
+   "word": "umbrella",
+   "wrong": [
+    "raincoat",
+    "helmet",
+    "hat"
+   ],
+   "hook": "When it rains in Bangkok, everyone suddenly needs this.",
+   "script": "You hold it above your head. It opens and closes. It keeps you dry, but sometimes the wind turns it inside out.",
+   "help": [
+    "rain",
+    "dry",
+    "open",
+    "handle",
+    "wind"
+   ],
+   "keys": [
+    "rain",
+    "dry",
+    "handle"
+   ]
+  },
+  {
+   "id": "ob02",
+   "cat": "objects",
+   "fmt": "storytelling",
+   "lvl": "medium",
+   "word": "alarm clock",
+   "wrong": [
+    "calendar",
+    "stopwatch",
+    "watch"
+   ],
+   "hook": "Every morning, a tiny enemy screams at me before the sun comes up.",
+   "script": "I hit the button and sleep five more minutes. It rings again, louder. In the end, I always get out of bed, angry.",
+   "help": [
+    "morning",
+    "ring",
+    "wake up",
+    "button",
+    "sleep"
+   ],
+   "keys": [
+    "wake up",
+    "ring",
+    "morning"
+   ]
+  },
+  {
+   "id": "ob03",
+   "cat": "objects",
+   "fmt": "imagination",
+   "lvl": "hard",
+   "word": "mirror",
+   "wrong": [
+    "window",
+    "painting",
+    "screen"
+   ],
+   "hook": "Imagine an object that shows you your face but never tells your secrets.",
+   "script": "You see yourself when you check your hair in the morning. It is made of glass. In scary movies, strange things happen inside it.",
+   "help": [
+    "reflection",
+    "glass",
+    "face",
+    "hair",
+    "bathroom"
+   ],
+   "keys": [
+    "reflection",
+    "glass",
+    "face"
+   ]
+  },
+  {
+   "id": "tr04",
+   "cat": "travel",
+   "fmt": "situation",
+   "lvl": "easy",
+   "word": "hotel",
+   "wrong": [
+    "airport",
+    "museum",
+    "station"
+   ],
+   "hook": "After a long trip, you walk in, get a key card, and finally lie on a soft bed.",
+   "script": "You pay to sleep here for one night or more. There is a reception desk and sometimes a pool. Breakfast is often included.",
+   "help": [
+    "room",
+    "key",
+    "reception",
+    "bed",
+    "stay"
+   ],
+   "keys": [
+    "room",
+    "reception",
+    "breakfast"
+   ]
+  },
+  {
+   "id": "tr05",
+   "cat": "travel",
+   "fmt": "description",
+   "lvl": "medium",
+   "word": "backpacker",
+   "wrong": [
+    "tour guide",
+    "flight attendant",
+    "driver"
+   ],
+   "hook": "This traveler carries everything on their back and sleeps in cheap places.",
+   "script": "They do not use luxury hotels. They meet people from many countries and walk a lot. They want adventure, not comfort.",
+   "help": [
+    "bag",
+    "cheap",
+    "adventure",
+    "walk",
+    "hostel"
+   ],
+   "keys": [
+    "bag",
+    "cheap",
+    "adventure"
+   ]
+  },
+  {
+   "id": "em04",
+   "cat": "emotions",
+   "fmt": "situation",
+   "lvl": "medium",
+   "word": "embarrassed",
+   "wrong": [
+    "surprised",
+    "disappointed",
+    "confused"
+   ],
+   "hook": "You walk into the wrong classroom and everyone turns to look at you.",
+   "script": "Your face turns red. You want the floor to open. Later it becomes a funny story, but not right then.",
+   "help": [
+    "red",
+    "face",
+    "laugh",
+    "wrong",
+    "shy"
+   ],
+   "keys": [
+    "red",
+    "shy",
+    "wrong"
+   ]
+  },
+  {
+   "id": "pr04",
+   "cat": "professions",
+   "fmt": "personal_experience",
+   "lvl": "easy",
+   "word": "dentist",
+   "wrong": [
+    "doctor",
+    "nurse",
+    "pharmacist"
+   ],
+   "hook": "I do not like going to see this person, but my teeth need them.",
+   "script": "They ask me to open my mouth wide. They use small tools and a bright light. They say, \"Please brush more!\"",
+   "help": [
+    "teeth",
+    "mouth",
+    "brush",
+    "light",
+    "open"
+   ],
+   "keys": [
+    "teeth",
+    "mouth",
+    "brush"
+   ]
+  },
+  {
+   "id": "an04",
+   "cat": "animals",
+   "fmt": "imagination",
+   "lvl": "medium",
+   "word": "penguin",
+   "wrong": [
+    "seagull",
+    "polar bear",
+    "seal"
+   ],
+   "hook": "Imagine a bird that wears a tuxedo but cannot fly.",
+   "script": "It lives in very cold places and walks in a funny way. It slides on its belly on the ice. It swims better than almost any bird.",
+   "help": [
+    "ice",
+    "swim",
+    "cold",
+    "black and white",
+    "waddle"
+   ],
+   "keys": [
+    "ice",
+    "swim",
+    "cold"
+   ]
+  },
+  {
+   "id": "an05",
+   "cat": "animals",
+   "fmt": "situation",
+   "lvl": "easy",
+   "word": "mosquito",
+   "wrong": [
+    "fly",
+    "ant",
+    "butterfly"
+   ],
+   "hook": "It is night, you are almost asleep, and you hear a tiny noise near your ear.",
+   "script": "It bites you and your skin gets itchy. It likes rainy places and warm weather. Some of them can make people sick.",
+   "help": [
+    "bite",
+    "itchy",
+    "night",
+    "noise",
+    "blood"
+   ],
+   "keys": [
+    "bite",
+    "itchy",
+    "night"
+   ]
+  },
+  {
+   "id": "fo04",
+   "cat": "food",
+   "fmt": "personal_experience",
+   "lvl": "medium",
+   "word": "birthday cake",
+   "wrong": [
+    "ice cream",
+    "sandwich",
+    "pudding"
+   ],
+   "hook": "Every year, we sing a song before we are allowed to eat it.",
+   "script": "It is sweet and has candles on top. You close your eyes and make a wish. Then everyone wants a big piece.",
+   "help": [
+    "candles",
+    "wish",
+    "sweet",
+    "sing",
+    "slice"
+   ],
+   "keys": [
+    "candles",
+    "wish",
+    "sing"
+   ]
+  },
+  {
+   "id": "fo05",
+   "cat": "food",
+   "fmt": "storytelling",
+   "lvl": "hard",
+   "word": "spicy",
+   "wrong": [
+    "sour",
+    "bitter",
+    "salty"
+   ],
+   "hook": "My friend said, \"It is not hot at all,\" and then his face turned red.",
+   "script": "He took one bite and started to cry. He drank three glasses of water. Thai people love it, but tourists are careful.",
+   "help": [
+    "chili",
+    "hot",
+    "water",
+    "tears",
+    "tongue"
+   ],
+   "keys": [
+    "chili",
+    "tongue",
+    "water"
+   ]
+  },
+  {
+   "id": "en04",
+   "cat": "entertainment",
+   "fmt": "description",
+   "lvl": "easy",
+   "word": "concert",
+   "wrong": [
+    "library",
+    "museum",
+    "restaurant"
+   ],
+   "hook": "Thousands of people jump and shout the same song at the same time.",
+   "script": "A singer or band plays live on a big stage. People hold phones and lights. You buy a ticket early because it sells out fast.",
+   "help": [
+    "stage",
+    "band",
+    "ticket",
+    "live",
+    "crowd"
+   ],
+   "keys": [
+    "stage",
+    "band",
+    "crowd"
+   ]
+  },
+  {
+   "id": "sp04",
+   "cat": "sports",
+   "fmt": "situation",
+   "lvl": "medium",
+   "word": "referee",
+   "wrong": [
+    "coach",
+    "captain",
+    "fan"
+   ],
+   "hook": "Everyone shouts at this person, but this person never plays.",
+   "script": "They blow a whistle and show a yellow or red card. They decide if a goal is fair. Without them, the match becomes a fight.",
+   "help": [
+    "whistle",
+    "card",
+    "rules",
+    "decide",
+    "fair"
+   ],
+   "keys": [
+    "whistle",
+    "card",
+    "rules"
+   ]
+  },
+  {
+   "id": "sc04",
+   "cat": "school",
+   "fmt": "situation",
+   "lvl": "easy",
+   "word": "canteen",
+   "wrong": [
+    "library",
+    "gym",
+    "office"
+   ],
+   "hook": "At 12:00 you run here because your stomach is shouting.",
+   "script": "You stand in line with a tray or money. You choose rice, noodles or a drink. It is loud and everyone is talking.",
+   "help": [
+    "lunch",
+    "line",
+    "tray",
+    "hungry",
+    "food"
+   ],
+   "keys": [
+    "lunch",
+    "line",
+    "hungry"
+   ]
+  },
+  {
+   "id": "sc05",
+   "cat": "school",
+   "fmt": "imagination",
+   "lvl": "medium",
+   "word": "substitute teacher",
+   "wrong": [
+    "principal",
+    "tutor",
+    "classmate"
+   ],
+   "hook": "Imagine you walk into class and the person you expect is not there.",
+   "script": "A stranger is standing at the front. They do not know your names. Some students try to trick them.",
+   "help": [
+    "absent",
+    "stranger",
+    "names",
+    "replace",
+    "class"
+   ],
+   "keys": [
+    "absent",
+    "stranger",
+    "replace"
+   ]
+  },
+  {
+   "id": "ob04",
+   "cat": "objects",
+   "fmt": "description",
+   "lvl": "easy",
+   "word": "scissors",
+   "wrong": [
+    "knife",
+    "stapler",
+    "ruler"
+   ],
+   "hook": "It has two blades and two holes for your fingers.",
+   "script": "You use it to cut paper or hair. It opens and closes. Little kids must be careful with it.",
+   "help": [
+    "cut",
+    "paper",
+    "blades",
+    "fingers",
+    "sharp"
+   ],
+   "keys": [
+    "cut",
+    "paper",
+    "sharp"
+   ]
+  },
+  {
+   "id": "ob05",
+   "cat": "objects",
+   "fmt": "situation",
+   "lvl": "hard",
+   "word": "wallet",
+   "wrong": [
+    "backpack",
+    "ticket",
+    "notebook"
+   ],
+   "hook": "You stop in the street and shout, \"Where is it?!\" and check every pocket.",
+   "script": "It holds your money and cards. Thieves love to take it. You feel very sad when it is empty.",
+   "help": [
+    "money",
+    "cards",
+    "pocket",
+    "lost",
+    "cash"
+   ],
+   "keys": [
+    "money",
+    "cards",
+    "pocket"
+   ]
+  },
+  {
+   "id": "te04",
+   "cat": "tech",
+   "fmt": "situation",
+   "lvl": "medium",
+   "word": "wi-fi",
+   "wrong": [
+    "battery",
+    "speaker",
+    "camera"
+   ],
+   "hook": "In a cafe, the first question is not about the menu, it is about this.",
+   "script": "It connects your phone to the internet without a cable. You ask for the name and the secret code. When it is slow, everyone looks angry.",
+   "help": [
+    "internet",
+    "router",
+    "connect",
+    "slow",
+    "cafe"
+   ],
+   "keys": [
+    "internet",
+    "connect",
+    "slow"
+   ]
+  }
+ ]
+}

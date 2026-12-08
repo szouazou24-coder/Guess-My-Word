@@ -1,0 +1,76 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "sessions": {
+      "$sid": {
+        "meta": {
+          ".read": "auth != null",
+          ".write": "auth != null && ((!data.exists() && newData.child('teacherUid').val() === auth.uid && auth.token.firebase.sign_in_provider !== 'anonymous') || data.child('teacherUid').val() === auth.uid)"
+        },
+        "roster": {
+          ".read": "auth != null",
+          ".write": "auth != null && root.child('sessions/' + $sid + '/meta/teacherUid').val() === auth.uid"
+        },
+        "seats": {
+          ".read": "auth != null",
+          "$num": {
+            ".write": "auth != null && root.child('sessions/' + $sid + '/meta').exists() && (!data.exists() || (data.val() === auth.uid && newData.val() === auth.uid) || root.child('sessions/' + $sid + '/meta/teacherUid').val() === auth.uid)",
+            ".validate": "$num.matches(/^[0-9]{1,3}$/) && newData.isString() && newData.val().length < 64"
+          }
+        },
+        "scores": {
+          ".read": "auth != null",
+          ".write": "auth != null && root.child('sessions/' + $sid + '/meta/teacherUid').val() === auth.uid"
+        },
+        "rotation": {
+          ".read": "auth != null",
+          ".write": "auth != null && root.child('sessions/' + $sid + '/meta/teacherUid').val() === auth.uid"
+        },
+        "state": {
+          ".read": "auth != null",
+          ".write": "auth != null && root.child('sessions/' + $sid + '/meta/teacherUid').val() === auth.uid"
+        },
+        "secret": {
+          "current": {
+            ".read": "auth != null && (root.child('sessions/' + $sid + '/meta/teacherUid').val() === auth.uid || root.child('sessions/' + $sid + '/state/speakerUid').val() === auth.uid)",
+            ".write": "auth != null && root.child('sessions/' + $sid + '/meta/teacherUid').val() === auth.uid"
+          }
+        },
+        "choices": {
+          "$rid": {
+            ".read": "auth != null && (root.child('sessions/' + $sid + '/meta/teacherUid').val() === auth.uid || (root.child('sessions/' + $sid + '/state/roundId').val() === $rid && (root.child('sessions/' + $sid + '/state/status').val() === 'speaking' || root.child('sessions/' + $sid + '/state/status').val() === 'locked' || root.child('sessions/' + $sid + '/state/status').val() === 'reveal')))",
+            ".write": "auth != null && root.child('sessions/' + $sid + '/meta/teacherUid').val() === auth.uid"
+          }
+        },
+        "answers": {
+          "$rid": {
+            ".read": "auth != null && root.child('sessions/' + $sid + '/meta/teacherUid').val() === auth.uid",
+            "$uid": {
+              ".read": "auth != null && auth.uid === $uid",
+              ".write": "auth != null && auth.uid === $uid && !data.exists() && root.child('sessions/' + $sid + '/state/status').val() === 'speaking' && root.child('sessions/' + $sid + '/state/roundId').val() === $rid && now <= root.child('sessions/' + $sid + '/state/endsAt').val() + 1500",
+              ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 3"
+            }
+          }
+        },
+        "reveal": {
+          ".read": "auth != null",
+          ".write": "auth != null && root.child('sessions/' + $sid + '/meta/teacherUid').val() === auth.uid"
+        },
+        "players": {
+          "$uid": {
+            ".read": "auth != null && (auth.uid === $uid || root.child('sessions/' + $sid + '/meta/teacherUid').val() === auth.uid)",
+            ".write": "auth != null && root.child('sessions/' + $sid + '/meta').exists() && ((auth.uid === $uid && (!data.exists() || data.val() === newData.val())) || root.child('sessions/' + $sid + '/meta/teacherUid').val() === auth.uid)",
+            ".validate": "newData.isString() && newData.val().matches(/^[0-9]{1,3}$/)"
+          }
+        }
+      }
+    },
+    "teachers": {
+      "$tuid": {
+        ".read": "auth != null && auth.uid === $tuid",
+        ".write": "auth != null && auth.uid === $tuid && auth.token.firebase.sign_in_provider !== 'anonymous'"
+      }
+    }
+  }
+}
